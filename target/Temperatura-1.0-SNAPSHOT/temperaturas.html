@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Conversor de Temperaturas</title>
+        <meta charset="UTF-8">
+    </head>
+    <body>
+        
+        <h2>Conversor de Temperatura</h2>
+        
+        <form action="TemperaturaServlet" method="POST">
+            
+            <label for="temp">Temperatura:</label>
+            <input type="text" id="temp" name="temperatura" required>
+            <br><br>
+
+            <label for="tipo">Conversión:</label>
+            <select id="tipo" name="tipoConversion">
+                <option value="C_F">Celsius a Fahrenheit</option>
+                <option value="F_C">Fahrenheit a Celsius</option>
+                <option value="C_K">Celsius a Kelvin</option>
+                <option value="K_C">Kelvin a Celsius</option>
+            </select>
+            <br><br>
+
+            <input type="submit" value="Convertir">
+            
+        </form>
+        
+    </body>
+</html>

@@ -1,0 +1,4 @@
+com\mycompany\temperatura\ConversorTemperatura.class
+com\mycompany\temperatura\resources\JakartaEE11Resource.class
+com\mycompany\temperatura\JakartaRestConfiguration.class
+com\mycompany\temperatura\TemperaturaServlet.class
